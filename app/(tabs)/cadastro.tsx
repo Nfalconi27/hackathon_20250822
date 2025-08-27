@@ -53,6 +53,7 @@ export default function Cadastro() {
             source={require('@/assets/images/caixa_elemento_cor_chapado_positivo.png')}
             style={styles.caixaLogo}
             contentFit="contain"
+            testID="caixaLogo"
           />
         }>
         <ThemedView style={styles.titleContainer}>
@@ -87,8 +88,7 @@ export default function Cadastro() {
           onPress={() => enviarCadastroMock()}
           color={'#0048b3'}
           disabled={textNomeProd == ''  || textPrzMax == '' || textTxJurAnual == ''}
-        />
-          
+        />          
       </ParallaxScrollView>
     </KeyboardAvoidingView>
   );
